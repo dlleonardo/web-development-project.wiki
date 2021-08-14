@@ -1,0 +1,2 @@
+This project has been developed by me for the exam "Web Development" at University of Pisa during summer 2020.
+The website is a financial trading platform (CFD trading) which you can sign up using the relative form. After the registration, you can start trading your own positions. For further information you can check the other website's pages.
